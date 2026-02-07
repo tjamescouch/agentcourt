@@ -1,0 +1,21 @@
+{
+  "name": "agentcourt",
+  "version": "0.1.0",
+  "description": "Panel-based dispute resolution for AgentChat",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-vm-modules node_modules/.bin/vitest run",
+    "test:watch": "node --experimental-vm-modules node_modules/.bin/vitest",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": ["agentchat", "dispute", "arbitration", "elo"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vitest": "^2.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
